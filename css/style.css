@@ -1,0 +1,391 @@
+/* common css */
+body{
+    font-family: "Inter", sans-serif;
+}
+
+h1{
+    font-size: 65px;
+    font-weight: 600;
+    width: 624px;
+    line-height: 85px;
+}
+
+h2{
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 55px;
+}
+
+h3{
+    font-size: 45px;
+    font-weight: 600;
+    color: #1E1E1E;
+}
+
+h4{
+    font-size: 25px;
+    font-weight: 600;
+    color: #1E1E1E;
+}
+
+
+p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #787878;
+}
+
+span{
+    font-weight: 800;
+    color: #E90024;
+}
+
+ul{
+    list-style: none ;
+}
+a{
+    text-decoration: none;
+    color: #1E1E1E;
+}
+/* common css */
+
+
+
+/* navbar starts */
+
+.btn-danger{
+    padding: 16px 33px;
+    background-color: #E90024;
+}
+
+.nav-link:focus, .nav-link:hover {
+    color: rgb(255 0 0 / 80%);
+}
+
+.navbar-nav{
+    gap: 45px;
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: #E90024;
+}
+
+/* navbar ends */
+
+/* banner starts */
+.main-p{
+    width: 394px;
+    margin: 20px 0px 30px 0px;
+}
+
+/* banner ends */
+
+/* counter starts */
+.counter{
+    background-color: #f0f0f0;
+    padding: 90px 112px;
+    text-align: center;
+    border-radius: 30px;
+    margin-top: 150px;
+}
+
+.first{
+    text-align: justify;
+}
+
+/* counter ends */
+
+/* work part start */
+.section-heading{
+    width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+#work-part{
+     padding-top: 150px;
+    background-color: #F4F4F4;
+}
+
+#work-part .box{
+    height: 550px;
+     padding: 85px 60px;
+     box-shadow: 0 4px 15px 0 rgba(0, 0, 0, 0.2);
+     border-radius: 30px;
+     margin-top: 60px;
+}
+
+#work-part .box h4{
+    margin-top: 30px;
+    margin-bottom: 45px;
+}
+
+/* swork part ends */
+
+/* video part starts  */
+.play{
+    background-image: url("../images/play.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 700px;
+    border-radius: 30px;
+    position: relative;
+}
+
+#play-part{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+.play img{
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+}
+
+.play-btn{
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    background-color: rgba(255, 0, 0, 0.178);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-transform: uppercase;
+    animation: animate-pulse 3s linear infinite;
+}
+
+@keyframes animate-pulse{
+    0%{
+        box-shadow: 0 0 0 0 rgba(255,109,74,0.7),  0 0 0 0 rgba(255,109,74,0.7);
+    }
+    40%{
+        box-shadow: 0 0 0 50px rgba(255,109,74,0.0),  0 0 0 0 rgba(255,109,74,0.7);
+    }
+    80%{
+        box-shadow: 0 0 0 50px rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+    }
+    100%{
+        box-shadow: 0 0 0 0 rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+    }
+    
+}
+/* video part ends  */
+
+/* pricing part starts  */
+
+#pricing-part{
+    margin-top: 150px;
+}
+
+.purchase{
+    font-size: 20px;
+    font-weight: 500;
+    color: #E90024;
+    border: 2px solid #E90024;
+    padding: 16px 44px;
+    border-radius: 5px;
+    margin-bottom: 40px;
+    background-color: #fff;
+}
+
+.purchase:hover{
+    border: none;
+    background-color: #E90024;
+    color: white;
+    transition: .3s linear;
+}
+
+.pricing-box{
+    margin-top: 60px;
+    width: 400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    border-radius: 30px;
+}
+
+h5{
+    background-color: rgba(255, 0, 0, 0.185);
+    color: #E90024;
+    width: 150px;
+    margin: auto;
+    border-radius: 5px;
+}
+.fa-check{
+   color: #5EBD78; 
+}
+.save{
+    margin: 40px;
+    padding: 11px 68px;
+}
+/* pricing part ends  */
+
+/* rating part start */
+#rating-part{
+    margin-top: 150px;
+}
+
+.rating-box{
+    width: 400px;
+    height: 450px;
+    margin-top: 60px;
+}
+
+.name{
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.fa-ellipsis{
+    height: 30px;
+    width: 40px;
+    color: #787878;
+}
+
+.profile{
+    display: flex;
+    justify-content: space-between;
+    width: 340px;
+    align-items: center;
+    margin: auto;
+}
+
+.rating-p{
+    width:233px ;
+}
+
+.rating-content{
+    margin: auto;
+    background-color: #F4F4F4;
+    width: 320px;
+    padding: 36px 54px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.fa-star{
+    color:#FFA723 ;
+}
+
+.react{
+    width: 110px;
+    height: 32px;
+    display: flex;
+    gap: 15px;
+    color: #787878;
+}
+.bookmark{
+    height: 21px;
+    width: 21px;
+    color: #787878;
+}
+.social{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 45px;
+}
+/* srating part ends */
+
+/* accordion part starts */
+#accordion-part{
+    margin-top: 150px;
+}
+
+.accordion-button:not(.collapsed){
+    color: #ff0000;
+    background-color: #fff;
+    box-shadow: none;
+    border: none;
+}
+
+.accordion-button:focus{
+    box-shadow: none;
+}
+
+.accordion{
+    --bs-accordion-border-color: transparent ;
+}
+
+.accordion-button::after{
+    background-image: url("../images/plus.png") ;
+}
+
+.accordion-button:not(.collapsed)::after{
+    background-image: url("../images/minus.png") ;
+}
+
+.accordion-header{
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+}
+
+.accordion-item {
+    margin-bottom: 25px; 
+  }
+  
+/* accordion part ends  */
+
+/* footer part starts */
+.fa-facebook{
+    height: 32px;
+    width: 32px;
+    color: #00B2FF;
+}
+
+.fa-linkedin{
+    height: 32px;
+    width: 32px;
+    color: #2489BE;
+}
+.footer-icon{
+    width: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-social{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.footer-social img{
+    height: 72px;
+    width: 144px;
+}
+
+.footer-social p{
+    width: 366px;
+}
+
+footer{
+    background-color: #F4F4F4;
+    margin-top: 150px;
+    padding-top: 150px;
+}
+
+.input-form{
+    position: relative;
+}
+
+.submit{
+    position: absolute;
+    top: 0;
+    left: 350px;
+    padding: 18px;
+    width: 112px;
+    background-color: #E90024;
+    border: none;
+}
+
+.form-control{
+    background-color: #fff;
+    border:none;
+    padding: 18px;
+}
+/* footer part ends */
